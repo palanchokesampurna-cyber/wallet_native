@@ -63,7 +63,6 @@ EXPO_PUBLIC_CLERK_PUBLISHABLE_KEY=<your_clerk_key>
 
 ```bash
 cd backend
-npm install
 npm run dev
 
 ```
@@ -72,6 +71,5 @@ npm run dev
 
 ```bash
 cd mobile
-npm install
-npx expo start
+yarn expo start
 ```
